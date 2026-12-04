@@ -42,3 +42,4 @@ mac:
   extendInfo:
     NSMicrophoneUsageDescription: Application requests access to the device's microphone for karaoke singing and recording.
 npmRebuild: false
+publish: null
